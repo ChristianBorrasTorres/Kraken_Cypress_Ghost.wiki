@@ -23,7 +23,7 @@ Welcome to the Kraken_Cypress_Ghost wiki!
 
 # ResembleJS
 ## Pros/Ventajas
-- La configuración de pasos de forma previa, permite que a la hora de crear escenarios no sea necesaria la creación innnecesaria de código, además que estos se desacoplan más de la interfaz gráfica sirviendo de forma general y dando mas valor a los casos con los que se trabaje.
+- No requiere de mayor configuración, solo instalar el paquete con un manejador de paquetes como npm.
 - A pesar de no haber sido utilizado en esta entrega, el que se otorgue la posibilidad de realizar caos de forma paralela, esto quiere decir crear dos usuarios y confrontando un escenario con los dos, permite una mayor oportunidad para por ejemplo testear situaciones que no se pueden plantear con otras herramientas.
 - Es una herramienta sumamente amigable con el usuario, al contrario de las herramientas pasadas es claro que su curva de aprendizaje es menor, así mismo permite generar documentación entendible gracias al lenguaje Gherkin.
 
