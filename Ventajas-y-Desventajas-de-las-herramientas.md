@@ -25,7 +25,8 @@ Welcome to the Kraken_Cypress_Ghost wiki!
 ## Pros/Ventajas
 - No requiere de mayor configuración, solo instalar el paquete con un manejador de paquetes como npm.
 - Se acopla con facilidad a cualquier aplicación.
-- Es ligero
+- Facil de implementar y entender.
+- Es ligero.
 
 ## Contras/Desventajas
 - Requiere de la creación adicional de funciones que permitan la generación de un reporte entendible para los humanos.
