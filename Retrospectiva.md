@@ -85,24 +85,23 @@
 
 #### Dejar de hacer:
 
-- Empezar con el desarrollo de las actividades sin haber leído completamente los componentes de la entrega
-
+- Dejar las entregas para ultimo minuto
 #### Empezar a hacer:
 
-- Sesiones de revisión grupal de las bases teóricas
+- complementar la informacion de coursera con recursos externos.
 - Actualizar el Kanban diariamente
 
 #### Hacer más de:
 
-- Reuniones grupales para revisar el avance general, solucionar dudas, hacer retroalimentación y pedir y proporcionar ayuda con las tareas que están causando dificultades.
-- Pruebas unitarias
+- Reuniones grupales dia de por medio para poder hacer el seguimiento de los avances y los posibles problemas.
+- Pruebas unitarias.
 
 #### Hacer menos de:
 
-- Tratar de solucionar los problemas sola sin pedir ayuda y solo preguntar cuando ya he perdido mucho tiempo en esa tarea
+- revisar por encima los materiales expuestos en coursera.
 
 #### Seguir haciendo:
 
-- Trabajo en equipo
-- Asignación equitativa de tareas
-- Comunicación constante y actitud colaborativa con el equipo
+- Trabajo en equipo.
+- Asignación equitativa de tareas.
+- Comunicación constante y actitud colaborativa con el equipo.
