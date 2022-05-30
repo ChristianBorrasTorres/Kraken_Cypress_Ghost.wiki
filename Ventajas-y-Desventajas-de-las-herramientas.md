@@ -30,3 +30,17 @@ Welcome to the Kraken_Cypress_Ghost wiki!
 
 ## Contras/Desventajas
 - Requiere de la creación adicional de funciones que permitan la generación de un reporte entendible para los humanos.
+
+# BackStopJS
+## Pros/Ventajas
+- Genera un reporte html de forma automática.
+- Cada uno de los escenarios a comparar tiene un sección independiente y definida de configuración.
+- Permite su uso como una herramienta "stand alone" o integrada dentro de una aplicación especifica.
+- Las rutas de las carpetas requeridas son fácilmente ajustables.
+- Permite el uso de múltiples archivos de configuración.
+- Se pueden usar diferentes viewports con tamaños personalizables.
+- Permite ajustar valor del porcentaje de comparacion para aprobar o fallar la prueba.
+## Contras/Desventajas
+- No es amigable si se requiere modificar o crear un reporte personalizado.
+- En cada ejecución se guarda las imagenes usadas incrementando considerablemente el tamaño de la carpeta de archivos.
+- Se requiere un paso inicial para ajustar los screenshots que toma como referencia.
