@@ -2,30 +2,29 @@
 
 #### Dejar de hacer:
 
-- Empezar con la implementación antes de haber revisado todo el material en Coursera
-- Dejar la implementación de las pruebas de un componente para más tarde
+- Guiarse unicamente por los tutoriales del curso
 
 #### Empezar a hacer:
 
-- Actualizar el Kanban puntualmente (en el momento que se realizó una tarea)
 - Revisar bien los materiales antes de las sesiones sincrónicas
+- Revisar la documentación de las herramientas mas allá del alcance del curso
 
 #### Hacer más de:
 
-- Buscar materiales fuera del alcance de los recursos en Coursera
-- Implementar pruebas unitarias que prueban más funcionalidades y steps (en vez de solo la creación del componente)
+- Buscar materiales y tutoriales fuera del alcance de los recursos en Coursera
 - Hacer un plan o horario para las tareas de la entrega semanal
+- Aprovechar de las entregas opcionales ofrecidas en el curso
 
 #### Hacer menos de:
 
 - Escribir código en la noche con mucho cansancio
-- Guiarse unicamente por los tutoriales del curso
 
 #### Seguir haciendo:
 
 - Tratar de que el código sea estructurado en la forma más simple
 - Preguntar a los compañeros si no está claro una tarea o cuando hay un problema con la implementación
 - Ser disponible para reunirse con los compañeros para arreglar un asunto de manera espontanea
+- Tratar de probar todas las herramientas presentadas en Coursera, aunque no sean obligatorias
 
 ### Retrospectiva integrante Christian Borrás Torres
 
