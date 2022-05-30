@@ -32,29 +32,28 @@
 #### Dejar de hacer:
 
 - Realizar las actividades respectivas tarde.
-- No utilizar las importaciones y partes del código
+- No realizar los tutoriales en los primeros días en que se encuentran disponibles.
 - Tratar de abarcar mas trabajo del posible.
 
 #### Empezar a hacer:
 
 - Preguntar en los grupos y el Slack acerca de mis cuestiones.
-- Implementar pruebas para la mayor parte del código posible
-- Practicar funciones en el código para hacer un mejor uso de los datos.
+- Implementar las pruebas lo mayor pronto posible en los inicios de la semana.
+- Prácticar el código de JavaScript, su sintaxis y semántica
 
 #### Hacer más de:
 
 - Ayudar a mis compañeros cuando lo necesiten.
-- Darle el tiempo necesario a las actividades
-- Mirar el material con antelación.
+- Darle el tiempo necesario a las actividades.
 
 #### Hacer menos de:
 
-- Retrasar las tareas hasta último momento.
+- Configurar el ambiente de pruebas, así como las herramientas de la semana.
 
 #### Seguir haciendo:
 
 - Reunirme con mis compañeros lo mas posible.
-- Compartir mis ideas con mis compañeros.
+- Contribuir al trabajo en general del equipo.
 
 
 ### Retrospectiva integrante Fredy Alejandro Russi Fajardo
